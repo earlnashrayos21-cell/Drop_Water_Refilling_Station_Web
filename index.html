@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DROPS Blog</title>
+  <link rel="icon" type="image/jpg" href="1x1.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="DropsStyle.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-left">
+      <a href="#" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About DROPS</a>
+      <a href="#story" class="nav-link">Our Story</a>
+      <a href="#goals" class="nav-link">Our Goals</a>
+      <a href="#contact" class="nav-link">Contact Us</a>
+    </div>
+    <img src="1x1.jpg" alt="DROPS Logo" class="nav-logo">
+  </header>
+
+  <!-- Hero Section (Slideshow) -->
+  <section class="hero-section">
+    <div class="slideshow">
+      <img src="img1.png" class="slide active" alt="Slide 1">
+      <img src="img2.png" class="slide" alt="Slide 2">
+      <img src="img3.png" class="slide" alt="Slide 3">
+    </div>
+    <div class="overlay">
+      <h1 class="hero-title"><span class="grad-text">Welcome to DROPS</span></h1>
+      <p class="hero-subtitle">A space that reflects growth, purpose, and calm — one drop at a time.</p>
+      <a class="cta" href="#about">Learn More</a>
+    </div>
+  </section>
+
+  <!-- About DROPS -->
+  <section id="about" class="content-section">
+    <div class="drops-bg"></div>
+    <div class="glass-card content-container">
+      <h2>About DROPS</h2>
+      <p>
+        DROPS is more than a name — it symbolizes how small actions can create ripples of change.
+        Our platform is built to share reflections, ideas, and stories that inspire mindfulness and creativity.
+        Like a drop in water, each thought we share spreads outward, touching others and shaping a calm, connected world.
+      </p>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section id="story" class="content-section">
+    <div class="drops-bg"></div>
+    <div class="glass-card content-container">
+      <h2>Our Story</h2>
+      <p>
+        DROPS began as a simple thought — that every person carries a story worth sharing.
+        Founded by a group of creative thinkers and dreamers, we wanted to create a digital space
+        where people could express their inner reflections freely. Over time, DROPS became a haven
+        for those who seek peace in the fast pace of life — a reminder to slow down and let moments flow naturally.
+      </p>
+    </div>
+  </section>
+
+  <!-- Our Goals -->
+  <section id="goals" class="content-section">
+    <div class="drops-bg"></div>
+    <div class="glass-card content-container">
+      <h2>Our Goals</h2>
+      <p>
+        Our goal is to build a community where authenticity thrives. We aim to:
+        <br><br>• Encourage creativity and reflection through stories and art.
+        <br>• Promote mindfulness in the digital age.
+        <br>• Inspire small positive actions that lead to meaningful change.
+        <br><br>
+        We believe that even a single drop can make a wave — and together, we can create an ocean of positivity.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Us -->
+  <section id="contact" class="content-section">
+    <div class="drops-bg"></div>
+    <div class="glass-card content-container">
+      <h2>Contact Us</h2>
+      <p>Connect with us through our social media pages or reach out directly:</p>
+      <div class="contact-icons">
+        <div class="contact-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+          <p>DROPS Official</p>
+        </div>
+        <div class="contact-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+          <p>@drops.creative</p>
+        </div>
+        <div class="contact-item">
+          <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone">
+          <p>+63 912 345 6789</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 DROPS Blog | Calm. Creative. Connected.</p>
+  </footer>
+
+  <!-- Script for Slideshow -->
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let current = 0;
+
+    function showNextSlide() {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }
+
+    setInterval(showNextSlide, 4000);
+  </script>
+
+</body>
+</html>
